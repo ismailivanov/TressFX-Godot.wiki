@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Hair from Blender](Blender)
 - [Assets](Assets)
 - [Nodes](Nodes)
 - [Tuning](Tuning)
